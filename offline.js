@@ -1,7 +1,7 @@
 // Service worker of the public page: the whole game is kept, so that it also starts without internet.
 // VERSION and FILES are filled in by the build, see vite.config.ts.
-const VERSION = 'a30e98e64929';
-const FILES = ["assets/app.webmanifest","assets/bell-BAYhb_S1.mp3","assets/birds-BIA1w4-y.mp3","assets/cannon-DKq8E_iu.mp3","assets/chop-1-B0dugBFy.mp3","assets/collapse-DGhCFLP9.mp3","assets/crickets-DWoxYzxl.mp3","assets/dog-md8_8eTV.mp3","assets/done-C4UJ16pw.mp3","assets/elephant-CPBI8hIN.mp3","assets/emscripten-module-uFzwHH0Y.wasm","assets/emscripten-module.browser-CxtofgZE.js","assets/ffi-4V2b7xu3.js","assets/fire-B644H0Ff.mp3","assets/gull-1-CMY9Ff_g.mp3","assets/gull-2-BZQkWCEQ.mp3","assets/hammer-1-BeNR-fUR.mp3","assets/howl-BTfId6es.mp3","assets/icon-180.png","assets/icon-192.png","assets/icon-512.png","assets/icon-5QXGYEcY.svg","assets/impact-CghowcrA.mp3","assets/index-DawoazT8.js","assets/module-ES6BEMUI-1pDpJVLn.js","assets/music-aufbau-BVt3ilVx.mp3","assets/music-schlacht-oUmcjEZB.mp3","assets/music-titel-CgicvBbn.mp3","assets/order-CdTyyeGh.mp3","assets/pick-1-13Gb9W_J.mp3","assets/pick-2-Dl9CVmeL.mp3","assets/place-CvOD7sGN.mp3","assets/sheep-wTqrsqnu.mp3","assets/shot-1-C8XSzH0j.mp3","assets/shot-2-IBiMIb3P.mp3","assets/shot-3-yQbQBmgB.mp3","assets/sword-1-DZfXdjdX.mp3","assets/sword-2-B5SYcT9C.mp3","assets/sword-3-DPexYCrS.mp3","assets/thunder-D4L_D36X.mp3","assets/tree-Dq7XACEg.mp3","assets/voice-england-CXN48GXf.mp3","assets/voice-france-BInND5t0.mp3","assets/voice-habsburg-m4GdPqO-.mp3","assets/voice-hussites-ditXx7jH.mp3","assets/voice-irish-DfG16ahK.mp3","assets/voice-ottomans-PBYjR8ZW.mp3","assets/voice-picts-BfFtxkkN.mp3","assets/voice-poland-DvmDiWmT.mp3","assets/voice-saxons-CVAlbhLQ.mp3","assets/voice-scots-DtKgnNq3.mp3","assets/voice-sweden-B5VN3Lyh.mp3","assets/voice-swiss-u3dVRFWL.mp3","assets/voice-vikings-Db0gaK3v.mp3","own/ashlar.jpg","own/bark.jpg","own/brick.jpg","own/dirt.jpg","own/figure.png","own/grass.jpg","own/leaves.png","own/manifest.json","own/planks.jpg","own/plaster.jpg","own/shingle.jpg","own/slate.jpg","own/stone.jpg","own/thatch.jpg","own/tile.jpg","own/timber.jpg"];
+const VERSION = '06959318a339';
+const FILES = ["assets/app.webmanifest","assets/bell-BAYhb_S1.mp3","assets/birds-BIA1w4-y.mp3","assets/cannon-DKq8E_iu.mp3","assets/chop-1-B0dugBFy.mp3","assets/collapse-DGhCFLP9.mp3","assets/crickets-DWoxYzxl.mp3","assets/dog-md8_8eTV.mp3","assets/done-C4UJ16pw.mp3","assets/elephant-CPBI8hIN.mp3","assets/emscripten-module-uFzwHH0Y.wasm","assets/emscripten-module.browser-CxtofgZE.js","assets/ffi-4V2b7xu3.js","assets/fire-B644H0Ff.mp3","assets/gull-1-CMY9Ff_g.mp3","assets/gull-2-BZQkWCEQ.mp3","assets/hammer-1-BeNR-fUR.mp3","assets/howl-BTfId6es.mp3","assets/icon-180.png","assets/icon-192.png","assets/icon-512.png","assets/icon-5QXGYEcY.svg","assets/impact-CghowcrA.mp3","assets/index-BmSgfFt2.js","assets/module-ES6BEMUI-1pDpJVLn.js","assets/music-aufbau-BVt3ilVx.mp3","assets/music-schlacht-oUmcjEZB.mp3","assets/music-titel-CgicvBbn.mp3","assets/order-CdTyyeGh.mp3","assets/pick-1-13Gb9W_J.mp3","assets/pick-2-Dl9CVmeL.mp3","assets/place-CvOD7sGN.mp3","assets/sheep-wTqrsqnu.mp3","assets/shot-1-C8XSzH0j.mp3","assets/shot-2-IBiMIb3P.mp3","assets/shot-3-yQbQBmgB.mp3","assets/sword-1-DZfXdjdX.mp3","assets/sword-2-B5SYcT9C.mp3","assets/sword-3-DPexYCrS.mp3","assets/thunder-D4L_D36X.mp3","assets/tree-Dq7XACEg.mp3","assets/voice-england-CXN48GXf.mp3","assets/voice-france-BInND5t0.mp3","assets/voice-habsburg-m4GdPqO-.mp3","assets/voice-hussites-ditXx7jH.mp3","assets/voice-irish-DfG16ahK.mp3","assets/voice-ottomans-PBYjR8ZW.mp3","assets/voice-picts-BfFtxkkN.mp3","assets/voice-poland-DvmDiWmT.mp3","assets/voice-saxons-CVAlbhLQ.mp3","assets/voice-scots-DtKgnNq3.mp3","assets/voice-sweden-B5VN3Lyh.mp3","assets/voice-swiss-u3dVRFWL.mp3","assets/voice-vikings-Db0gaK3v.mp3","own/ashlar.jpg","own/bark.jpg","own/brick.jpg","own/dirt.jpg","own/figure.png","own/grass.jpg","own/leaves.png","own/manifest.json","own/planks.jpg","own/plaster.jpg","own/shingle.jpg","own/slate.jpg","own/stone.jpg","own/thatch.jpg","own/tile.jpg","own/timber.jpg"];
 const CACHE = `rts-${VERSION}`;
 /** Files that keep their name when they change, and the second look, which is only kept once somebody has used it. */
 const EXTRA = 'rts-extra';
@@ -37,6 +37,15 @@ async function piece(request, response) {
   return new Response(whole.slice(from, to + 1), { status: 206, headers });
 }
 
+/** A piece of music that was not fetched with the game stays for the next time. The name changes with the content. */
+async function music(url) {
+  const known = await caches.match(url.href);
+  if (known) return known;
+  const response = await fetch(url.href);
+  if (response.status === 200) await (await caches.open(EXTRA)).put(url.href, response.clone());
+  return response;
+}
+
 async function answer(request) {
   const url = new URL(request.url);
   if (request.mode === 'navigate') {
@@ -49,6 +58,7 @@ async function answer(request) {
       throw error;
     }
   }
+  if (url.pathname.includes('/assets/music-')) return piece(request, await music(url));
   const cache = await caches.open(CACHE);
   const kept = await cache.match(request, { ignoreSearch: true });
   if (kept && url.pathname.includes('/assets/')) return piece(request, kept);
