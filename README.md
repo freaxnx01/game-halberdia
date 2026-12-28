@@ -114,6 +114,9 @@ This repo holds the built page only.
 
 ## Credits
 
+- Paintings in the main menu and while loading, all in the public domain: Thomas Cole (National Gallery of Art, Washington),
+  Hendrick Avercamp (Rijksmuseum, through Wikimedia Commons), and David Teniers, Johan Christian Dahl, Jean-Léon Gérôme,
+  J. M. W. Turner, Martin Johnson Heade, Charles de Steuben, Gustave Courbet and Salomon van Ruysdael (Cleveland Museum of Art, CC0)
 - Own look: models and figures made for this project, textures from [Poly Haven](https://polyhaven.com)
   and [ambientCG](https://ambientcg.com), CC0
 - Cartoon look: [KayKit](https://www.kaylousberg.com) Medieval Hexagon Pack and
