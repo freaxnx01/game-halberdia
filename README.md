@@ -1,4 +1,4 @@
-# game-rts-poc
+# Halberdia
 
 Graphics proof of concept for a browser strategy game: isometric camera, two medieval
 villages, animated units, box selection and right-click movement. Playable so far: citizens gather
