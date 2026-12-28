@@ -4,7 +4,7 @@ Graphics proof of concept for a browser strategy game: isometric camera, two med
 villages, animated units, box selection and right-click movement. Playable so far: citizens gather
 food, wood, gold and stone and put up buildings, which train new units. Units walk around obstacles and fight. A computer opponent plays the other side.
 
-**Play:** https://rts-poc.freax.games/
+**Play:** https://halberdia.freax.games/
 
 - Drag or click to select, double-click for all of a kind, right-click to walk
 - Ctrl + number saves a group, the number selects it, twice jumps there
@@ -72,7 +72,7 @@ food, wood, gold and stone and put up buildings, which train new units. Units wa
 - Minimap at the bottom right: click or drag to look there, right-click to send units; attacks on you blink
 - L switches between our own look and a cartoon look
 - Delete dismisses the selected units
-- [`?units=300`](https://rts-poc.freax.games/?units=300) for the performance test
+- [`?units=300`](https://halberdia.freax.games/?units=300) for the performance test
 
 - Buttons at the top left switch music and sound effects on and off
 
