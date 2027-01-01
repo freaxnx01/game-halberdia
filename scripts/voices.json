@@ -1,0 +1,865 @@
+{
+ "england": {
+  "language": "en",
+  "speakers": {
+   "man": [
+    "en_GB-vctk-medium",
+    "p256"
+   ],
+   "woman": [
+    "en_GB-vctk-medium",
+    "p228"
+   ],
+   "soldier": [
+    "en_GB-vctk-medium",
+    "p254"
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Yes, my lord?",
+     "What is it?",
+     "At your service."
+    ],
+    "go": [
+     "Right away.",
+     "I'm on my way."
+    ],
+    "work": [
+     "I'll get to work.",
+     "It shall be done."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Ready, sire.",
+     "My lord?",
+     "Your orders?"
+    ],
+    "go": [
+     "As you command.",
+     "Forward!", "Abso-bloody-lutely!|ˌæbsəblˈʌdilˈuːtli!"
+    ],
+    "attack": [
+     "For England!",
+     "Attack!"
+    ]
+   }
+  }
+ },
+ "saxons": {
+  "language": "en",
+  "speakers": {
+   "man": [
+    "en_GB-vctk-medium",
+    "p270"
+   ],
+   "woman": [
+    "en_GB-vctk-medium",
+    "p277"
+   ],
+   "soldier": [
+    "en_GB-vctk-medium",
+    "p279"
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Yes, lord?",
+     "What is it?",
+     "Here I am."
+    ],
+    "go": [
+     "At once.",
+     "I am going."
+    ],
+    "work": [
+     "To work!",
+     "It shall be done."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Ready, lord.",
+     "My lord?",
+     "What is your will?"
+    ],
+    "go": [
+     "As you wish.",
+     "Forward!"
+    ],
+    "attack": [
+     "For Wessex!",
+     "Hold the shield wall!"
+    ]
+   }
+  }
+ },
+ "scots": {
+  "language": "en",
+  "speakers": {
+   "man": [
+    "en_GB-vctk-medium",
+    "p252"
+   ],
+   "woman": [
+    "en_GB-vctk-medium",
+    "p249"
+   ],
+   "soldier": [
+    "en_GB-vctk-medium",
+    "p241"
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Aye, my lord?",
+     "What is it?",
+     "At your service."
+    ],
+    "go": [
+     "Right away.",
+     "I'm on my way."
+    ],
+    "work": [
+     "Off to work.",
+     "It will be done."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Ready!",
+     "Aye?",
+     "Your orders?"
+    ],
+    "go": [
+     "Aye, sir.",
+     "Forward!"
+    ],
+    "attack": [
+     "For Scotland!",
+     "Charge!"
+    ],
+    "cry": [
+     "Freedom!"
+    ]
+   }
+  }
+ },
+ "irish": {
+  "language": "en",
+  "speakers": {
+   "man": [
+    "en_GB-vctk-medium",
+    "p245"
+   ],
+   "woman": [
+    "en_GB-vctk-medium",
+    "p313"
+   ],
+   "soldier": [
+    "en_GB-vctk-medium",
+    "p298"
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Yes, my king?",
+     "What is it?",
+     "God be with you."
+    ],
+    "go": [
+     "Right away.",
+     "I'm on my way."
+    ],
+    "work": [
+     "To work!",
+     "It will be done."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Ready!",
+     "Yes, my king?",
+     "What are your orders?"
+    ],
+    "go": [
+     "As you wish.",
+     "Come on, lads!"
+    ],
+    "attack": [
+     "For Ireland!",
+     "Up and at them!"
+    ]
+   }
+  }
+ },
+ "france": {
+  "language": "fr",
+  "speakers": {
+   "man": [
+    "fr_FR-gilles-medium",
+    1.05
+   ],
+   "woman": [
+    "fr_FR-siwis-medium",
+    null
+   ],
+   "soldier": [
+    "fr_FR-gilles-medium",
+    0.9
+   ],
+   "maid": [
+    "fr_FR-siwis-medium",
+    null
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Oui, monseigneur ?",
+     "Qu'y a-t-il ?",
+     "À votre service."
+    ],
+    "go": [
+     "Tout de suite.",
+     "J'y vais."
+    ],
+    "work": [
+     "Au travail !",
+     "Ce sera fait."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Présent !",
+     "Vos ordres ?",
+     "Oui ?"
+    ],
+    "go": [
+     "À vos ordres.",
+     "En avant !"
+    ],
+    "attack": [
+     "Pour la France !",
+     "À l'attaque !"
+    ]
+   },
+   "maid": {
+    "select": [
+     "Présente !",
+     "Vos ordres ?",
+     "Oui ?"
+    ],
+    "go": [
+     "À vos ordres.",
+     "En avant !"
+    ],
+    "attack": [
+     "Pour la France !",
+     "À l'attaque !"
+    ]
+   }
+  }
+ },
+ "swiss": {
+  "spoken": "Zurich German, spoken for the game and turned into the voices below with Chatterbox, see scripts/voices-spoken.py",
+  "language": "de",
+  "speakers": {
+   "man": [
+    "de_DE-thorsten-medium",
+    1.05
+   ],
+   "woman": [
+    "de_DE-kerstin-medium",
+    null
+   ],
+   "soldier": [
+    "de_DE-thorsten-medium",
+    0.88
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Grüezi!",
+     "Jo, was isch?",
+     "Was bruchsch?",
+     "Sali!",
+     "Säg nu!",
+     "Ich bi ganz Ohr."
+    ],
+    "go": [
+     "Bi scho underwägs.",
+     "Mach i!",
+     "Mir gönd!",
+     "Nume nöd gsprängt!"
+    ],
+    "work": [
+     "A d'Arbet!",
+     "Wird gmacht.",
+     "S git immer öppis z tue.",
+     "Zerscht de Znüni!"
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Parat!",
+     "Da bin i!",
+     "Was söll i mache?",
+     "Potz Blitz!"
+    ],
+    "go": [
+     "Los gaht's!",
+     "Vorwärts, marsch!",
+     "Vorwärts, marsch!",
+     "Hü, uf d'Socke!"
+    ],
+    "attack": [
+     "Für d'Eidgenosse!",
+     "Druf und dra!",
+     "Jetz chlöpft's!",
+     "Uf si mit Gebrüll!",
+     "Jetz isch gnueg Heu dune!"
+    ]
+   },
+   "winkelried": { "cry": ["De Freiheit e Gass!"] },
+   "bubenberg": { "cry": ["Mir gänd nöd na!"] },
+   "tell": { "cry": ["Dur die hohl Gass mues er cho."] }
+  }
+ },
+ "habsburg": {
+  "language": "de",
+  "speakers": {
+   "man": [
+    "de_DE-thorsten-medium",
+    0.99
+   ],
+   "woman": [
+    "de_DE-kerstin-medium",
+    null
+   ],
+   "soldier": [
+    "de_DE-thorsten-medium",
+    0.86
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Ja, Herr?",
+     "Was wünscht Ihr?",
+     "Zu Diensten."
+    ],
+    "go": [
+     "Sogleich.",
+     "Ich gehe schon."
+    ],
+    "work": [
+     "An die Arbeit!",
+     "Es wird erledigt."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Bereit, mein Herr.",
+     "Eure Befehle?",
+     "Zu Befehl."
+    ],
+    "go": [
+     "Wie Ihr befehlt.",
+     "Vorwärts!"
+    ],
+    "attack": [
+     "Für Habsburg!",
+     "Zum Angriff!"
+    ]
+   }
+  }
+ },
+ "vikings": {
+  "language": "is",
+  "speakers": {
+   "man": [
+    "is_IS-talromur-medium",
+    "bjartur"
+   ],
+   "woman": [
+    "is_IS-talromur-medium",
+    "rosa"
+   ],
+   "soldier": [
+    "is_IS-talromur-medium",
+    "alfur"
+   ],
+   "maid": [
+    "is_IS-talromur-medium",
+    "dilja"
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Já, herra?",
+     "Hvað er það?",
+     "Til þjónustu."
+    ],
+    "go": [
+     "Strax.",
+     "Ég fer af stað."
+    ],
+    "work": [
+     "Að verki!",
+     "Það skal gert."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Tilbúinn.",
+     "Hvað skal gera?",
+     "Já, jarl?"
+    ],
+    "go": [
+     "Eins og þú vilt.",
+     "Áfram!"
+    ],
+    "attack": [
+     "Fyrir Óðin!",
+     "Til vopna!"
+    ]
+   },
+   "maid": {
+    "select": [
+     "Tilbúin.",
+     "Hvað skal gera?",
+     "Já, jarl?"
+    ],
+    "go": [
+     "Eins og þú vilt.",
+     "Áfram!"
+    ],
+    "attack": [
+     "Fyrir Óðin!",
+     "Til vopna!"
+    ]
+   }
+  }
+ },
+ "picts": {
+  "language": "cy",
+  "speakers": {
+   "man": [
+    "cy_GB-bu_tts-medium",
+    "low"
+   ],
+   "woman": [
+    "cy_GB-bu_tts-medium",
+    "high"
+   ],
+   "soldier": [
+    "cy_GB-bu_tts-medium",
+    "low2"
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Ie, arglwydd?",
+     "Beth sydd?",
+     "Dw i yma."
+    ],
+    "go": [
+     "Ar unwaith.",
+     "Dw i'n mynd."
+    ],
+    "work": [
+     "I'r gwaith!",
+     "Fe wnaf i."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Yn barod.",
+     "Arglwydd?",
+     "Beth yw eich gorchymyn?"
+    ],
+    "go": [
+     "Fel y mynnwch.",
+     "Ymlaen!"
+    ],
+    "attack": [
+     "Dros y brenin!",
+     "Ymosodwch!"
+    ]
+   }
+  }
+ },
+ "ottomans": {
+  "language": "tr",
+  "speakers": {
+   "man": [
+    "de_DE-thorsten-medium",
+    1.03
+   ],
+   "woman": [
+    "de_DE-kerstin-medium",
+    null
+   ],
+   "soldier": [
+    "de_DE-thorsten-medium",
+    0.89
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Buyurun?",
+     "Evet, efendim?",
+     "Emrinizdeyim."
+    ],
+    "go": [
+     "Hemen.",
+     "Gidiyorum."
+    ],
+    "work": [
+     "İş başına!",
+     "Hemen yapıyorum."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Hazırım.",
+     "Emriniz?",
+     "Evet?"
+    ],
+    "go": [
+     "Emredersiniz.",
+     "İleri!"
+    ],
+    "attack": [
+     "Padişah için!",
+     "Hücum!"
+    ]
+   }
+  }
+ },
+ "hussites": {
+  "language": "cs",
+  "speakers": {
+   "man": [
+    "cs_CZ-jirka-medium",
+    null
+   ],
+   "woman": [
+    "cs_CZ-kasandra-medium",
+    null
+   ],
+   "soldier": [
+    "cs_CZ-jirka-medium",
+    0.88
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Ano, pane?",
+     "Co se děje?",
+     "K službám."
+    ],
+    "go": [
+     "Hned.",
+     "Už jdu."
+    ],
+    "work": [
+     "Do práce!",
+     "Bude to hotovo."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Připraven.",
+     "Co poroučíte?",
+     "Ano, bratře?"
+    ],
+    "go": [
+     "Jak rozkážete.",
+     "Vpřed!"
+    ],
+    "attack": [
+     "Za pravdu!",
+     "Hr na ně!"
+    ]
+   }
+  }
+ },
+ "poland": {
+  "language": "pl",
+  "speakers": {
+   "man": [
+    "pl_PL-mc_speech-medium",
+    null
+   ],
+   "woman": [
+    "pl_PL-gosia-medium",
+    null
+   ],
+   "soldier": [
+    "pl_PL-darkman-medium",
+    null
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Tak, panie?",
+     "Co się stało?",
+     "Do usług."
+    ],
+    "go": [
+     "Już idę.",
+     "Natychmiast."
+    ],
+    "work": [
+     "Do roboty!",
+     "Zrobi się."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Gotów.",
+     "Jakie rozkazy?",
+     "Słucham?"
+    ],
+    "go": [
+     "Tak jest!",
+     "Naprzód!"
+    ],
+    "attack": [
+     "Za Polskę!",
+     "Do ataku!"
+    ]
+   }
+  }
+ },
+ "sweden": {
+  "language": "sv",
+  "speakers": {
+   "man": [
+    "sv_SE-nst-medium",
+    null
+   ],
+   "woman": [
+    "no_NO-nvcc-medium",
+    "high"
+   ],
+   "soldier": [
+    "sv_SE-nst-medium",
+    0.88
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Ja, herre?",
+     "Vad är det?",
+     "Till er tjänst."
+    ],
+    "go": [
+     "Genast.",
+     "Jag är på väg."
+    ],
+    "work": [
+     "Till arbetet!",
+     "Det ska bli gjort."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Redo.",
+     "Era order?",
+     "Ja?"
+    ],
+    "go": [
+     "Som ni befaller.",
+     "Framåt!"
+    ],
+    "attack": [
+     "För Sverige!",
+     "Till anfall!"
+    ]
+   }
+  }
+ },
+ "swiss-fr": {
+  "language": "fr",
+  "speakers": {
+   "man": [
+    "fr_FR-gilles-medium",
+    1.0
+   ],
+   "woman": [
+    "fr_FR-siwis-medium",
+    null
+   ],
+   "soldier": [
+    "fr_FR-gilles-medium",
+    0.86
+   ],
+   "maid": [
+    "fr_FR-siwis-medium",
+    null
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Adieu !",
+     "Ça joue !",
+     "Y a pas le feu au lac !"
+    ],
+    "go": [
+     "On y va !",
+     "J'arrive !"
+    ],
+    "work": [
+     "Au travail !",
+     "Ça joue, je m'en occupe."
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Présent !",
+     "Adieu !",
+     "Ça joue !"
+    ],
+    "go": [
+     "On y va !",
+     "En avant !"
+    ],
+    "attack": [
+     "Nom de bleu !",
+     "Vive la Suisse !",
+     "En avant, la Suisse !"
+    ]
+   },
+   "maid": {
+    "select": [
+     "Adieu !",
+     "Qu'est-ce qu'il y a ?"
+    ],
+    "go": [
+     "On y va !",
+     "J'arrive !"
+    ],
+    "attack": [
+     "Nom de bleu !",
+     "Vive la Suisse !"
+    ],
+    "cry": [
+     "À la soupe !"
+    ]
+   }
+  }
+ },
+ "swiss-it": {
+  "language": "it",
+  "speakers": {
+   "man": [
+    "fr_FR-gilles-medium",
+    1.0
+   ],
+   "woman": [
+    "it_IT-paola-medium",
+    null
+   ],
+   "soldier": [
+    "fr_FR-gilles-medium",
+    0.88
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Ciao, dimmi!",
+     "Eccomi!",
+     "Che cosa c'è?"
+    ],
+    "go": [
+     "Subito!",
+     "Arrivo!"
+    ],
+    "work": [
+     "Al lavoro!",
+     "Ci penso io!"
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Sono pronto!",
+     "Presente!",
+     "Eccomi!"
+    ],
+    "go": [
+     "Forza, andiamo!",
+     "Avanti!"
+    ],
+    "attack": [
+     "All'attacco!",
+     "Viva la Svizzera!",
+     "Forza, ragazzi!"
+    ]
+   }
+  }
+ },
+ "swiss-rm": {
+  "language": "it",
+  "speakers": {
+   "man": [
+    "fr_FR-gilles-medium",
+    1.0
+   ],
+   "woman": [
+    "it_IT-paola-medium",
+    null
+   ],
+   "soldier": [
+    "fr_FR-gilles-medium",
+    0.88
+   ]
+  },
+  "lines": {
+   "citizen": {
+    "select": [
+     "Allegra!|alˈeːɡra",
+     "Eccomi!"
+    ],
+    "go": [
+     "Subito!",
+     "Arrivo!"
+    ],
+    "work": [
+     "Al lavoro!",
+     "Ci penso io!"
+    ]
+   },
+   "soldier": {
+    "select": [
+     "Allegra!|alˈeːɡra",
+     "Presente!"
+    ],
+    "go": [
+     "Forza, andiamo!",
+     "Avanti!"
+    ],
+    "attack": [
+     "Viva la Svizra!|ˈviːva la ˈʒvitsra",
+     "All'attacco!"
+    ]
+   }
+  }
+ }
+}

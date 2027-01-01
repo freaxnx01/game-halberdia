@@ -1,0 +1,39 @@
+/*
+ * All colours of the interface in one place. Another theme needs one more block here and one more name in theme.ts.
+ * What means something, such as red for danger, green for health or the colours of the sides, stays the same in every theme.
+ */
+:root {
+  --panel: #1d1a14;  /* Windows and panels */
+  --panel-high: #2a251c;  /* the upper end of their shading */
+  --panel-low: #17140f;  /* the lower end, and behind everything */
+  --well: #0d0b08;  /* Fields to type in */
+  --button: #3a3225;
+  --button-on: #4a4028;  /* a button that stands out */
+  --chosen: #6b5a32;  /* and one that is pressed */
+  --line: #7d6a43;  /* Frames */
+  --line-soft: #5a4d33;  /* Lines within a window */
+  --picture: #675a47;  /* Behind the pictures of buildings and people */
+  --text: #f3ead6;
+  --text-soft: #cdbf9d;  /* what matters less */
+  --text-faint: #a99c7f;  /* and least */
+  --gold: #e4c36f;  /* Headings */
+  --bright: #ffe9a8;  /* What is under the mouse, and what is new */
+}
+
+[data-theme=blue] {
+  --panel: #141b26;
+  --panel-high: #1d2838;
+  --panel-low: #0f151e;
+  --well: #090d13;
+  --button: #24344a;
+  --button-on: #2f4664;
+  --chosen: #3b5a80;
+  --line: #4d6d92;
+  --line-soft: #35506f;
+  --picture: #43566e;
+  --text: #e8eef5;
+  --text-soft: #b3c3d6;
+  --text-faint: #8598ae;
+  --gold: #e4c36f;
+  --bright: #cfe4ff;
+}
