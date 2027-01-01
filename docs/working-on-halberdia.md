@@ -10,7 +10,10 @@ The label on the issue decides:
 |---|---|---|
 | **Clearly defined**: a bug, a text, a setting | `ai-implement` | pipeline, default model |
 | **Demanding, but it can be described**: a new battle, a rule of the game | `ai-implement`, `agent:claude`, `model:opus` | pipeline, Claude Opus |
-| **Designing and trying out**: figures, flags, sound, balance | none | a session with a person |
+| **Designing and trying out**: figures, flags, sound, balance | `needs-session` | a session with a person |
+
+The label `needs-session` keeps an issue away from the pipeline, even if somebody adds `ai-implement`:
+`.github/workflows/agent.yml` checks for it. Issues about design and balance get it when they are written.
 
 If the pipeline gets an issue that turns out to be a matter of taste, it says so in the issue and stops.
 A person approves every pull request of the pipeline. Merging publishes the game.
@@ -32,6 +35,7 @@ A person approves every pull request of the pipeline. Merging publishes the game
   duplicate or left-over entry fails the tests. Real umlauts, Swiss `ss`, never `ß`.
 - **Version:** the top entry of `src/changelog.ts` is the version of the game and its news for players,
   in both languages. Every change a player notices gets an entry.
+  `CHANGELOG.md` is the list from before that and gets no new entries, and there is no `version.js`.
 - **New state in the simulation** goes into `checksum()` and into saved games.
 - **New commands** need their shape in `src/net/commands.ts`. New reasons to refuse one need a text in `src/hud.ts`.
 - **Lists in `src/custom.ts`, `src/banner.ts` and `src/charges.ts`:** append only, links and saved games refer to the position.
