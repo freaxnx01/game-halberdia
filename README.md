@@ -1,8 +1,8 @@
 # Halberdia
 
-Graphics proof of concept for a browser strategy game: isometric camera, two medieval
-villages, animated units, box selection and right-click movement. Playable so far: citizens gather
-food, wood, gold and stone and put up buildings, which train new units. Units walk around obstacles and fight. A computer opponent plays the other side.
+A real-time strategy game for the browser, from the viking age to the age of industry: citizens gather
+food, wood, gold and stone and put up buildings, which train soldiers, ships and machines. Play against
+the computer, in campaigns, or with friends.
 
 **Play:** https://halberdia.freax.games/
 

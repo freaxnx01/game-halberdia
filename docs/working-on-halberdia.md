@@ -35,7 +35,7 @@ A person approves every pull request of the pipeline. Merging publishes the game
 - **New state in the simulation** goes into `checksum()` and into saved games.
 - **New commands** need their shape in `src/net/commands.ts`. New reasons to refuse one need a text in `src/hud.ts`.
 - **Lists in `src/custom.ts`, `src/banner.ts` and `src/charges.ts`:** append only, links and saved games refer to the position.
-- **Balance:** campaigns have to stay winnable and the peoples about equally strong; the tests check both.
+- **Balance:** campaigns have to stay winnable and the peoples about equally strong. Say in the pull request how you checked it.
 - **Nothing from the game that inspired this one:** no graphics, sounds, texts or code, and no instructions for getting at them.
 - **Own recordings** of people never go into the repo, only the finished synthetic voices.
 
