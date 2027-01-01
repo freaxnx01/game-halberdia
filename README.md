@@ -131,6 +131,11 @@ Halberdia is inspired by "Empires: Dawn of the Modern World" (2003, Stainless St
 project of its own, with no connection to the makers of that game. It contains no graphics, sounds,
 texts or code from it; some of the numbers, such as costs and hit points, follow that game.
 
+## Licence
+
+The code is under the [MIT licence](LICENSE.md). It does not cover the music, sounds, voices, pictures, textures
+and models: those from others keep the licences named in the credits, and for our own no licence is given yet.
+
 ## Credits
 
 - Paintings in the main menu and while loading, all in the public domain: Thomas Cole (National Gallery of Art, Washington),
