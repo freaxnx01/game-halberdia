@@ -1,0 +1,31 @@
+name: Claude
+on:
+  issues:
+    types: [labeled]
+
+permissions:            # a reusable workflow can't be granted more than its
+  contents: write       # caller; the repo's default GITHUB_TOKEN is read-only,
+  pull-requests: write  # so omitting this fails the run at startup_failure.
+  issues: write
+  actions: write        # retry-dispatch.sh re-dispatches THIS workflow; without
+                        # it every retry 403s and transient failures go hard
+
+jobs:
+  claude:
+    # needs-session: matters of taste, done with a person (docs/working-on-halberdia.md)
+    if: github.event.label.name == 'ai-implement' && !contains(github.event.issue.labels.*.name, 'needs-session')
+    uses: freaxnx01/agent-workflow/.github/workflows/agent-implement.yml@v2
+    secrets:            # no ANTHROPIC_API_KEY on purpose: Claude runs on the subscription, not on the API
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}   # without it the pipeline silently falls back to claude
+    with:
+      issue-number: ${{ github.event.issue.number }}
+      runner-labels: '["ubuntu-latest"]'
+      default-model: z-ai/glm-5.3  # demanding issues get the labels agent:claude + model:opus
+      pipeline-ref: v2
+      agent: opencode
+      review-model: claude-sonnet-5
+      timeout-minutes: 120
+      claude-timeout-minutes: 100
+      ai-review-human-merge: true # the pipeline reviews its own draft and marks it ready; a human merges
+      self-fix: true              # on request_changes the implementing agent fixes the findings; max 2 rounds
