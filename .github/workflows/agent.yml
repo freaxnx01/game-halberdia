@@ -1,0 +1,37 @@
+name: Claude
+on:
+  issues:
+    types: [labeled]
+
+permissions:            # a reusable workflow can't be granted more than its
+  contents: write       # caller; the repo's default GITHUB_TOKEN is read-only,
+  pull-requests: write  # so omitting this fails the run at startup_failure.
+  issues: write
+  actions: write        # retry-dispatch.sh re-dispatches THIS workflow; without
+                        # it every retry 403s and transient failures go hard
+
+jobs:
+  claude:
+    if: github.event.label.name == 'ai-implement'
+    uses: freaxnx01/agent-workflow/.github/workflows/agent-implement.yml@v2
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+      NTFY_URL: ${{ secrets.NTFY_URL }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_CODE_OAUTH_TOKEN_TEAM: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_TEAM }}
+      CLAUDE_CODE_OAUTH_TOKEN_PERSONAL: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_PERSONAL }}
+      # Pipeline App, needed for unattended merges. These two lines and the
+      # allowlist just below belong together: enable all three or none. Replace each
+      # <...>; see step 7 of docs/PIPELINE-APP-SETUP.md in freaxnx01/agent-workflow.
+      # PIPELINE_APP_ID: <expression for secrets.PIPELINE_APP_ID, as above>
+      # PIPELINE_APP_PRIVATE_KEY: <expression for secrets.PIPELINE_APP_PRIVATE_KEY, as above>
+    with:
+      # pipeline-author-allowlist: <app-name>[bot]
+      issue-number: ${{ github.event.issue.number }}
+      runner-labels: '["ubuntu-latest"]'
+      default-model: z-ai/glm-5.3
+      pipeline-ref: v2
+      agent: opencode
+      ai-review-human-merge: true
