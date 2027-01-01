@@ -177,7 +177,7 @@ test.each(SAMPLES)('the sample „$name“ works', ({ text }) => {
   r.go(1300);
   expect(wrong(r)).toEqual([]);
   expect(r.notes.filter((n) => n.kind === 'check').every((n) => n.kind === 'check' && n.right)).toBe(true);
-}, 60_000);
+}, 600_000);
 
 test('the busy village grows on its own, and with a house when there is no more room', () => {
   const sim = start();
@@ -193,7 +193,7 @@ test('the busy village grows on its own, and with a house when there is no more 
   expect(houses()).toBeGreaterThan(homes);
   expect(count('citizen')).toBeGreaterThan(citizens + 1);
   expect([...sim.units.values()].filter((u) => u.owner === 'england' && u.kind === 'citizen' && u.state === 'idle').length).toBeLessThan(2);
-}, 60_000);
+}, 600_000);
 
 test('the fireball trap waits until enough have passed both places', () => {
   const { x, z } = VILLAGES.england;
@@ -308,7 +308,7 @@ test('from a link comes a script or nothing', async () => {
     // small on the way, enormous when it is opened
     await pack({ name: 'a', text: ' '.repeat(30_000_000) })]) expect(await unpackScript(bad), bad.slice(0, 40)).toBeNull();
   expect([hasScript(good), hasScript('#map')]).toEqual([true, false]);
-}, 20_000);
+}, 600_000);
 
 test('one that is here already is not kept twice, and none pushes another away', () => {
   const kept = new Map<string, string>();

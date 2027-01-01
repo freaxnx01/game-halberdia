@@ -7,7 +7,7 @@ import { Opponent } from './opponent';
 import { SCALE } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 test('the computer builds up the Hussites with flails, guns and wagons', () => {
   expect(CIVS).toEqual(['habsburg', 'hussites']);

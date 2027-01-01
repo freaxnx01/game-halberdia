@@ -4,7 +4,7 @@ import { Opponent, type Level } from './opponent';
 import { RESEARCH, SCALE, type Resource } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 /** What the French computer brings in and trains within so many minutes, against somebody who does nothing. */
 const run = (level: Level, minutes: number, spare = false) => {

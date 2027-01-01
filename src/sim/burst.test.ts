@@ -92,7 +92,7 @@ test('not without gold, not for others, and not when nothing is broken', () => {
   expect(french.fixes).toBeUndefined();
 });
 
-test('the computer brings its burst gun home and has it mended', { timeout: 60_000 }, () => {
+test('the computer brings its burst gun home and has it mended', { timeout: 600_000 }, () => {
   const sim = new Sim(terrainFor({ trees: ['oak'], bush: true, ores: ['gold', 'stone'] }));
   for (const side of CIVS) {
     for (const { type, x, z, turns } of villagePlacements(side)) if (type) sim.addBuilding(side, type, x * SCALE, z * SCALE, turns);

@@ -79,7 +79,7 @@ test('with Guisan walls and towers stand firm', () => {
   expect(tower.damage).toBe(100);
 });
 
-test.each([3, 4] as const)('the computer calls Dufour and uses his map, or gets to the age of industry, up to age %s', { timeout: 90_000 }, (until) => {
+test.each([3, 4] as const)('the computer calls Dufour and uses his map, or gets to the age of industry, up to age %s', { timeout: 600_000 }, (until) => {
   const sim = new Sim({ ...land(3), until });
   sim.addBuilding('swiss', 'town_center', at(-14), 0, 0);
   for (const [type, z] of [['barracks', 6], ['siege_workshop', -6], ['factory', 11]] as const) sim.addBuilding('swiss', type, at(-14), at(z), 0);

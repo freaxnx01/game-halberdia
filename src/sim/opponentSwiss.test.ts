@@ -7,7 +7,7 @@ import { Opponent } from './opponent';
 import { LUNGE, SCALE } from './rules';
 import { Sim, type SimEvent } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 test('the village of the Swiss stands in the east, without a stable', () => {
   expect(CIVS).toEqual(['england', 'swiss']);

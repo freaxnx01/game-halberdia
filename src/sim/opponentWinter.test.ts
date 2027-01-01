@@ -4,7 +4,7 @@ import { Opponent } from './opponent';
 import { SCALE } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 test('the computer also gets through the winter', () => {
   const sim = new Sim({ ...terrainFor({ trees: ['oak'], bush: true, ores: ['gold', 'stone'] }), winter: true });

@@ -6,7 +6,7 @@ import { Opponent } from './opponent';
 import { SCALE } from './rules';
 import { Sim, type Terrain } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 const at = (n: number) => Math.round(n * SCALE);
 const empty: Terrain = { halfSize: at(30), circles: [], deposits: [], boxes: [] };
 

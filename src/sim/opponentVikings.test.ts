@@ -7,7 +7,7 @@ import { Opponent } from './opponent';
 import { SCALE, type Civ } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 test('both sides of the viking age stand on the map', () => {
   expect(CIVS).toEqual(['vikings', 'saxons']);

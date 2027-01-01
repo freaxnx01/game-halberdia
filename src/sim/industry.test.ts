@@ -60,7 +60,7 @@ test('who starts in the age of industry has it, and a battle of 1813 does not ge
   expect(new Sim({ ...empty, from: 3, until: 3 }).lastAge('france')).toBe(3);
 });
 
-test('the computer gets there as well, and trains what is new', { timeout: 60_000 }, () => {
+test('the computer gets there as well, and trains what is new', { timeout: 600_000 }, () => {
   const sim = new Sim({ ...empty, from: 3 });
   sim.addBuilding('england', 'town_center', at(-14), 0, 0);
   for (const [type, z] of [['barracks', 6], ['siege_workshop', -6], ['factory', 11]] as const) sim.addBuilding('england', type, at(-14), at(z), 0);

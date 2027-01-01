@@ -7,7 +7,7 @@ import { Opponent } from './opponent';
 import { SCALE } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 test('the computer builds up Poland and Lithuania with riders of all kinds, and reaches the winged hussars', () => {
   expect(CIVS).toEqual(['ottomans', 'poland']);

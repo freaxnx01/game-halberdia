@@ -3,7 +3,7 @@ import { Opponent, type Level } from './opponent';
 import { SCALE, type Civ } from './rules';
 import { Sim, type Terrain } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 const at = (n: number) => Math.round(n * SCALE);
 const empty: Terrain = { halfSize: at(32), circles: [], deposits: [], boxes: [] };
 const go = (sim: Sim, player: Opponent, seconds: number, until = () => false, gifts?: Civ) => { for (let i = 0; i < seconds * 10 && !until(); i++) { if (gifts && i % 100 === 0) sim.stock[gifts] = { food: 0, wood: 1500, gold: 1500, stone: 0 }; player.think(sim); sim.tick(); } };

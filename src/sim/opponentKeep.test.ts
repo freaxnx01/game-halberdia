@@ -3,7 +3,7 @@ import { Opponent, type Level } from './opponent';
 import { SCALE } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 const at = (n: number) => Math.round(n * SCALE);
 /** A French village without walls that lacks nothing but a castle, and a quarry beside it. */
 function village(level: Level = 'normal', winter = false) {

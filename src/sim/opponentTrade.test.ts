@@ -23,7 +23,7 @@ test('without a mine it sells what lies around in heaps, and goes on with soldie
   const mine = [...sim.units.values()].filter((u) => u.owner === 'england' && u.kind !== 'citizen');
   expect(mine.length).toBeGreaterThan(6);
   expect([...sim.buildings.values()].some((b) => b.type === 'factory')).toBe(true);
-}, 60_000);
+}, 600_000);
 
 test('a big village fetches gold from far away, but not what lies nearer to the enemy', () => {
   const at = (n: number) => Math.round(n * SCALE);

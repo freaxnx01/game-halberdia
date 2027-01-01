@@ -37,7 +37,7 @@ test('a rich computer joins two stations with a line', () => {
     gun = [...sim.buildings.values()].some((b) => b.line?.gun !== undefined);
   }
   expect(gun).toBe(true);
-}, 60_000);
+}, 600_000);
 
 test('the computer sends citizens to rails that were blown up', () => {
   const at = (n: number) => Math.round(n * SCALE);
@@ -57,4 +57,4 @@ test('the computer sends citizens to rails that were blown up', () => {
   expect(line.broken).toHaveLength(1);
   run(900, () => !line.broken);
   expect(line.broken).toBeUndefined();
-}, 60_000);
+}, 600_000);

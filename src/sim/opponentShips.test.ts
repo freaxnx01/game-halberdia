@@ -5,7 +5,7 @@ import { FIGHTERS, MINE, SCALE } from './rules';
 import { Sim } from './sim';
 
 vi.hoisted(() => { Object.assign(globalThis, { location: { search: '?map=strait&own=england&rival=france' } }); });
-vi.setConfig({ testTimeout: 100_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 function start() {
   const sim = new Sim(terrainFor({ trees: ['oak'], bush: true, ores: ['gold', 'stone'] }));

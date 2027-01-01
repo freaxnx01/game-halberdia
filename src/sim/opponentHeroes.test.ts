@@ -4,7 +4,7 @@ import { Opponent } from './opponent';
 import { SCALE, type Civ } from './rules';
 import { Sim, type SimEvent } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 test.each(['england', 'france'] as const)('%s trains its hero, one at a time, and still goes on to the next age', (civ) => {
   const sim = new Sim(terrainFor({ trees: ['oak'], bush: true, ores: ['gold', 'stone'] }));

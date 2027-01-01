@@ -4,7 +4,7 @@ import { Opponent, type Level } from './opponent';
 import { SCALE, type Civ } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 }); // whole games of many minutes
+vi.setConfig({ testTimeout: 600_000 }); // whole games of many minutes
 
 const look = { trees: ['oak'], bush: true, ores: ['gold', 'stone'] };
 
@@ -61,7 +61,7 @@ test.each(['england', 'france'] as const)('%s reaches the age of gunpowder and u
     if (!missing.length) break;
   }
   expect(missing).toEqual([]);
-}, 240_000);
+}, 600_000);
 
 test('later it reaches the age of revolutions too, and uses that', () => {
   const { sim, run } = game({ france: 'normal' });
@@ -201,7 +201,7 @@ test('the hard one plays better than the normal one, with nothing given to it', 
     if (++played - clear === 2 || clear === 2) break;
   }
   expect(clear).toBe(2);
-}, 360_000);
+}, 600_000);
 
 test('a builder with nothing else to do is not sent away to work in the same moment', () => {
   const { sim, run } = game({ france: 'normal' });

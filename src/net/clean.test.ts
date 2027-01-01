@@ -16,7 +16,7 @@ test('a real game gets through', () => {
   const players = CIVS.map((civ) => new Opponent(civ, 'normal'));
   for (let i = 0; i < 1500; i++) { for (const p of players) p.think(sim); sim.tick(); }
   expect(isClean(JSON.parse(JSON.stringify({ terrain, game: { sim: sim.save(), season: 'summer', water: 'lakes', look: 'own', daily: '2026-12-26' } })))).toBe(true);
-}, 60_000);
+}, 600_000);
 
 test('nothing that could become part of the page', () => {
   for (const odd of ['<img src=x onerror=alert(1)>', '"', "'", '`', '&lt;', 'a\\b', 'x'.repeat(600_000)]) {

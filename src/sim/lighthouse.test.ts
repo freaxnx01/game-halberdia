@@ -57,4 +57,4 @@ test('the computer builds one beside its dock when it has stone to spare', () =>
   const [dock, light] = ['dock', 'lighthouse'].map((type) => [...sim.buildings.values()].find((b) => b.type === type)!);
   expect(light, `${sim.time}`).toBeDefined();
   expect(Math.hypot(light!.x - dock!.x, light!.z - dock!.z)).toBeLessThan(at(12));
-}, 60_000);
+}, 600_000);

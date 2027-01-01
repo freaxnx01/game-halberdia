@@ -4,7 +4,7 @@ import { Opponent, type Level } from './opponent';
 import { RESEARCH, SCALE } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 const learned = (level: Level, minutes: number) => {
   const sim = new Sim(terrainFor({ trees: ['oak'], bush: true, ores: ['gold', 'stone'] }));

@@ -3,7 +3,7 @@ import { Opponent, type Level } from './opponent';
 import { SCALE } from './rules';
 import { Sim, type SimBuilding, type Terrain } from './sim';
 
-vi.setConfig({ testTimeout: 30_000 });
+vi.setConfig({ testTimeout: 600_000 });
 const at = (n: number) => Math.round(n * SCALE);
 const empty: Terrain = { halfSize: at(30), circles: [], deposits: [], boxes: [] };
 

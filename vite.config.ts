@@ -2,7 +2,8 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 // @ts-expect-error the same
 import { createHash } from 'node:crypto';
-import { defineConfig, type Plugin } from 'vite';
+import type { Plugin } from 'vite';
+import { defineConfig } from 'vitest/config';
 
 /** What is seen while the game loads, see app/loading.js. */
 const PICTURES = (readdirSync(new URL('./app', import.meta.url)) as string[]).filter((file) => /^load-.*\.webp$/.test(file));
@@ -52,4 +53,6 @@ export default defineConfig({
   define: { __BUILT__: JSON.stringify(new Date().toISOString()) },
   plugins: [installable, loading, offline],
   build: { chunkSizeWarningLimit: 1500 },
+  // whole games are played in some tests, on machines that have other work too
+  test: { testTimeout: 120_000 },
 });

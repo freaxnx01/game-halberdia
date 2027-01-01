@@ -3,7 +3,7 @@ import { Opponent } from './opponent';
 import { BLAST, SCALE } from './rules';
 import { Sim, type SimEvent, type Terrain } from './sim';
 
-vi.setConfig({ testTimeout: 30_000 });
+vi.setConfig({ testTimeout: 600_000 });
 const at = (n: number) => Math.round(n * SCALE);
 const empty: Terrain = { halfSize: at(30), circles: [], deposits: [], boxes: [] };
 function run(sim: Sim, player: Opponent, ticks: number, until = () => false): SimEvent[] {

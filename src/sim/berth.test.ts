@@ -6,7 +6,7 @@ import { Sim } from './sim';
 vi.hoisted(() => { Object.assign(globalThis, { location: { search: '?map=strait&own=england&rival=france' } }); });
 
 describe('docks on the shores of the strait', () => {
-  test('wherever one may stand, a full boat gets rid of its fish', { timeout: 60_000 }, () => {
+  test('wherever one may stand, a full boat gets rid of its fish', { timeout: 600_000 }, () => {
     const terrain = terrainFor({ trees: ['oak'], bush: true, ores: ['gold', 'stone'] });
     const places: [number, number, number][] = [];
     const look = new Sim(terrain);

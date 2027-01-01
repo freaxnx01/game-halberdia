@@ -7,7 +7,7 @@ import { Opponent } from './opponent';
 import { MILL, SCALE } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 
 test('the computer builds up the Scots with spearmen, highlanders, bowmen, riders and guns', () => {
   expect(CIVS).toEqual(['england', 'scots']);

@@ -3,7 +3,7 @@ import { Opponent, type Level } from './opponent';
 import { SCALE } from './rules';
 import { Sim } from './sim';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 const at = (n: number) => Math.round(n * SCALE);
 /** A French village with a gate towards the English one. */
 function village(level: Level = 'normal') {

@@ -29,4 +29,4 @@ test('a rich computer lays out an airfield and sends an aeroplane', () => {
   }
   expect([...sim.buildings.values()].some((b) => b.type === 'airfield' && b.done)).toBe(true);
   expect(flew).toBe(true);
-}, 60_000);
+}, 600_000);

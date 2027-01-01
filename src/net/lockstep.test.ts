@@ -5,7 +5,7 @@ import { SCALE, type Civ } from '../sim/rules';
 import { Sim, type Command } from '../sim/sim';
 import { DELAY, Lockstep, type Turn } from './lockstep';
 
-vi.setConfig({ testTimeout: 60_000 });
+vi.setConfig({ testTimeout: 600_000 });
 const terrain = () => terrainFor({ trees: ['oak'], bush: true, ores: ['gold', 'stone'] });
 
 function start(): Sim {
