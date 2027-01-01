@@ -28,4 +28,5 @@ jobs:
       pr-number: ${{ fromJSON(inputs.pr-number) }}
       runner-labels: '["ubuntu-latest"]'
       pipeline-ref: v2
+      review-model: claude-sonnet-5
       ai-review-human-merge: true
