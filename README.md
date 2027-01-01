@@ -24,10 +24,10 @@ the computer, in campaigns, or with friends.
 - Fire: draw a fire trench and light it with archers (right click); build a burning ball on a hill, select it and right click to roll it down
 - Practice ground: menu (Escape) or `?mode=practice`, every unit and building of both sides for nothing
 - Winter landscape: menu (Esc), new game, or `?season=winter`
-- Sides: England, France or the Swiss, for you and the opponent: menu (Esc), new game, or `?own=swiss&rival=france`
+- Sides: England, France, the Swiss Confederates, Habsburg, the Vikings, the Anglo-Saxons, the Picts, Scotland, Ireland, the Ottomans, the Hussites, Poland-Lithuania and Sweden, for you and the opponent: menu (Esc), new game, or `?own=swiss&rival=france`
 - Heroes: train Henry V, Joan of Arc or Winkelried in the town centre; V selects the hero, X uses the special action
 - Lakes with fish: citizens build a dock on the shore, it trains fishing boats, a right click on a shoal sends them out
-- Three maps (menu, new game, or `?map=`): `lakes`, `strait`, which only ships can cross (transports carry troops, warships shell the shore), and `pass`, mountains with three passes that can be walled off
+- Maps (menu, new game, or `?map=`): `lakes`, `river`, a river with a bridge and two fords, `strait`, which only ships can cross (transports carry troops, warships shell the shore), `pass`, mountains with three passes that can be walled off, `oasis`, a pond in the desert where it never rains or snows, `savanna`, a waterhole in dry grass where giraffes come to drink, `forest`, woods almost everywhere, with clearings and paths, `islands`, one island for every side in the open sea, and `moor`, a swamp that slows every army, until winter freezes it
 - Soldiers on foot can man a tower: select them and right click it; archers shoot from inside
 - Mountains block sight and arrows; catapults throw over them
 - A Christmas tree in every village from the first of December to the sixth of January (`?xmas=on` at any time)
