@@ -110,7 +110,26 @@ Synthetic speech, made with [Piper](https://github.com/OHF-Voice/piper1-gpl). Th
 [NST](https://www.nb.no/sprakbanken/en/resource-catalogue/oai-nb-no-sbr-17/) and
 [NVCC](https://www.nb.no/sprakbanken/en/resource-catalogue/oai-nb-no-sbr-75/).
 
-This repo holds the built page only.
+## Development
+
+TypeScript, [Vite](https://vite.dev) and three.js; the page is static and needs no server.
+
+```bash
+npm ci
+npm run dev       # local server
+npm run check     # types
+npm test          # all tests; npx vitest run src/foo.test.ts for one file
+npm run build     # into dist/
+```
+
+Every pull request runs all tests, and every push to `main` publishes the game. How the code is laid
+out and what has to be kept in mind: [docs/working-on-halberdia.md](docs/working-on-halberdia.md).
+
+## Origin
+
+Halberdia is inspired by "Empires: Dawn of the Modern World" (2003, Stainless Steel Studios). It is a
+project of its own, with no connection to the makers of that game. It contains no graphics, sounds,
+texts or code from it; some of the numbers, such as costs and hit points, follow that game.
 
 ## Credits
 
