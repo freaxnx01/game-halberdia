@@ -27,5 +27,9 @@ test('people, age and time of the day can be heard', () => {
   expect(villageMusic({ civ: 'france', age: 2, time: 'day' })).toContain('gambe');
   expect(villageMusic({ civ: 'france', age: 3, time: 'day' })).toContain('trommeln');
   expect(villageMusic({ civ: 'france', age: 4, time: 'day' })[0]).toBe('promenade');
+  expect(villageMusic({ civ: 'vikings', age: 1, time: 'day' })[0]).toBe('langschiff');
+  expect(villageMusic({ civ: 'saxons', age: 1, time: 'day' })).not.toContain('langschiff');
+  expect(villageMusic({ civ: 'swiss', age: 4, time: 'day' })[0]).toBe('laendler');
+  for (const age of [1, 2, 3] as const) expect(villageMusic({ civ: 'swiss', age, time: 'day' })).not.toContain('laendler');
   expect([battleMusic({ civ: 'scots' }), battleMusic({ civ: 'france' })]).toEqual(['highland', 'schlacht']);
 });

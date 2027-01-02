@@ -8,6 +8,9 @@ interface Change { version: string; /** ISO date. */ day: string; news: string[]
 
 /** What is new for players, newest first. The first one is the version shown in the menu: a new entry makes a new version. */
 export const CHANGES: Change[] = [
+  { version: '0.57', day: '2027-01-02', news: [
+    t('Neue Musik: Die Wikinger haben ihr eigenes Stück, „Langschiff am Ufer“, und bei den Eidgenossen spielt im Industriezeitalter das Handörgeli einen Ländler.'),
+  ] },
   { version: '0.56', day: '2027-01-01', news: [
     t('Kampfwagen, grosse Schiffe und Belagerungstürme tragen die Fahne ihres Volkes statt eines einfarbigen Tuchs, die Hussiten also den Kelch.'),
   ] },

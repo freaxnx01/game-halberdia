@@ -891,6 +891,7 @@ export const PLAY: Record<string, string> = {
   'Alles, was nur an oder aus sein kann, hat jetzt einen Schalter: in den Einstellungen und im Karteneditor.': 'Everything that can only be on or off now has a switch: in the settings and in the map editor.',
   'Fussspuren im Schnee und im Sand sind nicht mehr so gleichmässig: Jeder geht in seinem eigenen Schritt.': 'Footprints in the snow and in the sand are no longer so even: everybody walks at their own pace.',
   'Vögel zwitschern nur noch ab und zu und leiser, in der Wüste gar nicht mehr.': 'Birds only sing now and then and more quietly, and no longer in the desert.',
+  'Neue Musik: Die Wikinger haben ihr eigenes Stück, „Langschiff am Ufer“, und bei den Eidgenossen spielt im Industriezeitalter das Handörgeli einen Ländler.': 'New music: the Vikings have a piece of their own, “Longship on the Shore”, and for the Confederates the button accordion plays a ländler in the age of industry.',
   'Kampfwagen, grosse Schiffe und Belagerungstürme tragen die Fahne ihres Volkes statt eines einfarbigen Tuchs, die Hussiten also den Kelch.': 'War wagons, big ships and siege towers fly the flag of their people instead of a plain cloth, so the Hussites show their chalice.',
   'Regenpfützen sehen jetzt aus wie Wasser, mit Schlamm am Rand.': 'Puddles of rain now look like water, with mud around them.',
   'Die Zugbrücke liegt jetzt unten, bis ein Feind naht. Mit „Oben halten“ bleibt sie zu.': 'The drawbridge is now down until an enemy comes near. “Keep it up” keeps it shut.',
