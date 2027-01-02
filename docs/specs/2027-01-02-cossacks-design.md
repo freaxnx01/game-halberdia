@@ -1,6 +1,6 @@
 # The Ukrainian Cossacks: design
 
-Status: draft, waiting for approval.
+Status: approved on 2 January 2027.
 
 ## Intent
 
@@ -16,7 +16,8 @@ are collected at the end and checked later. Work does not wait for that.
 
 ## Non-goals
 
-- A campaign and historical battles of their own. They come later, as a separate piece of work.
+- A campaign. It comes later, as a separate piece of work. One battle, Caffa 1616, is part of this, because every
+  people needs one (`src/battles.test.ts`), and so is a place in the demo (`src/demo.test.ts`).
 - The ages of revolutions and of industry.
 - The timeline (issue #12).
 
@@ -51,7 +52,7 @@ are collected at the end and checked later. Work does not wait for that.
 
 | Unit | Age | Behaviour |
 |---|---|---|
-| **Chaika** (boat) | 1 | Takes the place of the transport and the warship. Fast, cheap, fragile. Carries 10 on foot, no riders or engines. Whoever on board has a bow or a gun shoots from there, with his own range and damage; an empty boat cannot shoot. If it sinks, those on board are lost, as with a transport. |
+| **Chaika** (boat) | 1 | Takes the place of the transport and the warship. Fast, cheap, fragile. Carries 10 on foot, no riders or engines. Whoever on board has a bow or a gun shoots from there, with his own range and damage; an empty boat cannot shoot. The crew fires at will, as from a tower; the boat itself takes no order to attack. If it sinks, those on board are lost, as with a transport. |
 | **Plastun** (scout with a gun) | 2 | Unseen after lying still for 3 seconds, anywhere on land, not only among trees. Otherwise the rules of `HIDING`: a shot gives him away, whoever comes close or a scout finds him. Few hit points, slow to load, costly enough that an army of them does not pay. |
 | **Tabor wagon** | 1 | Has no weapon. Whoever stands on foot close to it takes less damage from arrows and bullets, not from blows. Several wagons do not add up. |
 
