@@ -13,6 +13,8 @@ const PIECES: Record<Track, [name: string, where: string]> = {
   gambe: [t('Laute und Gambe'), t('Im Dorf ab dem zweiten Zeitalter')],
   trommeln: [t('Pfeifen und Trommeln'), t('Im Dorf, im dritten Zeitalter')],
   promenade: [t('Sommer an der Promenade'), t('Im Dorf, im vierten Zeitalter')],
+  laendler: [t('Handörgeli-Ländler'), t('Bei den Eidgenossen am Tag, im vierten Zeitalter')],
+  langschiff: [t('Langschiff am Ufer'), t('Bei den Wikingern, am Tag')],
   nordwind: [t('Nordwind'), t('Bei Wikingern und Angelsachsen')],
   huegel: [t('Grüne Hügel'), t('Bei Iren, Schotten und Pikten')],
   pfeifen: [t('Irische Pfeifen'), t('Bei Iren, Schotten und Pikten, am Tag')],
